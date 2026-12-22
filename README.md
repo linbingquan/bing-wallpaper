@@ -17,8 +17,10 @@ bun run wallpapers
 
 ## Latest Bing Wallpaper
 
-![20261222](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg&rf=LaDigue_UHD.jpg&w=900&c=1)
+![20261223](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg&rf=LaDigue_UHD.jpg&w=900&c=1)
 
+![20261223](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg&rf=LaDigue_UHD.jpg&w=272&c=1)
+![20261222](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg&rf=LaDigue_UHD.jpg&w=272&c=1)
 ![20261222](https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg&rf=LaDigue_UHD.jpg&w=272&c=1)
 ![20261221](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg&rf=LaDigue_UHD.jpg&w=272&c=1)
 ![20261221](https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg&rf=LaDigue_UHD.jpg&w=272&c=1)
@@ -26,5 +28,3 @@ bun run wallpapers
 ![20261220](https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg&rf=LaDigue_UHD.jpg&w=272&c=1)
 ![20261219](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg&rf=LaDigue_UHD.jpg&w=272&c=1)
 ![20261219](https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg&rf=LaDigue_UHD.jpg&w=272&c=1)
-![20261218](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg&rf=LaDigue_UHD.jpg&w=272&c=1)
-![20261218](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg&rf=LaDigue_UHD.jpg&w=272&c=1)
