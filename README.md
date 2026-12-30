@@ -17,8 +17,10 @@ bun run wallpapers
 
 ## Latest Bing Wallpaper
 
-![20261230](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&rf=LaDigue_UHD.jpg&w=900&c=1)
+![20261231](https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg&rf=LaDigue_UHD.jpg&w=900&c=1)
 
+![20261231](https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg&rf=LaDigue_UHD.jpg&w=272&c=1)
+![20261230](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&rf=LaDigue_UHD.jpg&w=272&c=1)
 ![20261230](https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg&rf=LaDigue_UHD.jpg&w=272&c=1)
 ![20261229](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&rf=LaDigue_UHD.jpg&w=272&c=1)
 ![20261229](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg&rf=LaDigue_UHD.jpg&w=272&c=1)
@@ -26,5 +28,3 @@ bun run wallpapers
 ![20261228](https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg&rf=LaDigue_UHD.jpg&w=272&c=1)
 ![20261227](https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg&rf=LaDigue_UHD.jpg&w=272&c=1)
 ![20261227](https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_UHD.jpg&rf=LaDigue_UHD.jpg&w=272&c=1)
-![20261226](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg&rf=LaDigue_UHD.jpg&w=272&c=1)
-![20261226](https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg&rf=LaDigue_UHD.jpg&w=272&c=1)
